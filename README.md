@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Pauli 👋
 
-<!--
-**mpmoraleservin/mpmoraleservin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Your solo product team.** I design, build and launch custom systems for businesses: to streamline their operations, or to bring their ideas to life.
 
-Here are some ideas to get you started:
+Product strategy, technology and AI, design and marketing, in one person. Nothing gets lost in the handoff.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Ways to work with me
+- **Custom systems** · internal tools, dashboards and platforms built around how you work
+- **New products** · MVPs designed, built and launched end to end
+- **Fractional product lead** · product direction and technical decisions, without a full-time hire
+- **AI integration** · assistants and automations connected to your data
+- **UI migration** · your outdated interface, modernized in 2 weeks
+
+### Selected work
+| Project | What it is |
+|---|---|
+| [McKinley Fine Art](https://pauli.works/work/mckinley/) | Digital commerce and 3D virtual exhibition · live at mckinley.art |
+| [Regenta](https://pauli.works/work/regenta/) | AI product for HR compliance |
+| [MedVirtual / BerryVirtual](https://pauli.works/work/medvirtual/) | Enterprise SaaS for virtual staffing |
+| [RouteGenius](https://pauli.works/work/routegenius/) | SaaS for home services |
+| [Waterfront](https://pauli.works/work/waterfront/) | Logistics marketplace |
+| [Hi Coach](https://pauli.works/work/hicoach/) | AI coaching app |
+| [Slingr Docs](https://pauli.works/work/slingr/) | 340+ pages of developer docs, migrated from Jekyll to Hugo |
+| [Rubber Ducks](https://pauli.works/work/rubberducks/) | Bootcamp: six juniors in, five hires out |
+
+### Stack I use often
+Next.js · TypeScript · NestJS · Supabase · AWS Lambda · Claude & OpenAI APIs · FlutterFlow · Stripe
+
+📍 Based in Argentina, working US hours · 🌐 [pauli.works](https://pauli.works) · ✉️ hello@pauli.works · [LinkedIn](https://www.linkedin.com/in/mpmoraleservin/)
