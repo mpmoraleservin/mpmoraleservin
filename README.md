@@ -4,7 +4,7 @@
 
 Product strategy, technology and AI, design and marketing, in one person. Nothing gets lost in the handoff.
 
-### Ways to work with me
+### Things I work on every day
 - **Custom systems** · internal tools, dashboards and platforms built around how you work
 - **New products** · MVPs designed, built and launched end to end
 - **Fractional product lead** · product direction and technical decisions, without a full-time hire
