@@ -11,18 +11,6 @@ Product strategy, technology and AI, design and marketing, in one person. Nothin
 - **AI integration** · assistants and automations connected to your data
 - **UI migration** · your outdated interface, modernized in 2 weeks
 
-### Selected work
-| Project | What it is |
-|---|---|
-| [McKinley Fine Art](https://pauli.works/work/mckinley/) | Digital commerce and 3D virtual exhibition · live at mckinley.art |
-| [Regenta](https://pauli.works/work/regenta/) | AI product for HR compliance |
-| [MedVirtual / BerryVirtual](https://pauli.works/work/medvirtual/) | Enterprise SaaS for virtual staffing |
-| [RouteGenius](https://pauli.works/work/routegenius/) | SaaS for home services |
-| [Waterfront](https://pauli.works/work/waterfront/) | Logistics marketplace |
-| [Hi Coach](https://pauli.works/work/hicoach/) | AI coaching app |
-| [Slingr Docs](https://pauli.works/work/slingr/) | 340+ pages of developer docs, migrated from Jekyll to Hugo |
-| [Rubber Ducks](https://pauli.works/work/rubberducks/) | Bootcamp: six juniors in, five hires out |
-
 ### Stack I use often
 Next.js · TypeScript · NestJS · Supabase · AWS Lambda · Claude & OpenAI APIs · FlutterFlow · Stripe
 
